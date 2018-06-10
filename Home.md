@@ -244,3 +244,7 @@ prototype -parent object - to avoid duplicate
 
 ES- 6 : class, constructor
 
+
+type script
+
+npm isntall -g typescript --> typescript compiler
