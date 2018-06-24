@@ -250,6 +250,35 @@ type script
 npm install -g typescript --> typescript compiler
 
 _________________________________________
+Angular components based arch:
+   - template / html page
+   - components 
+   - css
+   - ng g c component-name
 
-bootstrap for css
-primefaces for angular components - install and import
+Templates:
+   - Form templates (UI logic)
+   - Reactive templates (Component logic)
+       - FormGroup /FormcontrolName
+       - Formbuilders
+
+Angular Services:
+   - @Injectable
+   - Separated from the UI and back end
+   - ng g s servicename
+
+Routing:
+    - no direct UI path
+    - for page loading / forward / backward/ browser history
+  
+
+Resolvers:
+ 
+ - ng g r resolverservicename
+
+
+-- bootstrap for css
+-- kindoUI / primefaces for third party angular UI components - install and import
+-- angular CLI
+-- font awesome for fonts
+--loopback (JS) /springboot (Java) for creating server side 
