@@ -247,4 +247,9 @@ ES- 6 : class, constructor
 
 type script
 
-npm isntall -g typescript --> typescript compiler
+npm install -g typescript --> typescript compiler
+
+_________________________________________
+
+bootstrap for css
+primefaces for angular components - install and import
